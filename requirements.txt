@@ -1,0 +1,7 @@
+streamlit
+langchain-ollama
+langchain-groq
+google-genai
+pypdf
+python-docx
+beautifulsoup4
